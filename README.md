@@ -3,8 +3,9 @@
   <h1>Aster</h1>
   <p>A browser crafted for you.</p>
   <p><a href="https://aster.aryan.am">aster.aryan.am</a></p>
-  [![GitHub Downloads](https://img.shields.io/github/downloads/aryan-madan/aster/total?style=flat&logo=github&logoColor=white&label=Downloads&labelColor=18181B&color=3F3F46
-  )](https://github.com)
+  <a href="https://github.com/aryan-madan/aster">
+    <img src="https://img.shields.io/github/downloads/aryan-madan/aster/total?style=flat&logo=github&logoColor=white&label=Downloads&labelColor=18181B&color=3F3F46" alt="GitHub Downloads">
+  </a>
 </div>
 
 ## Installation
