@@ -1,0 +1,73 @@
+name: Bug report
+description: Something in Aster isn't working as expected.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Aster. Please search [existing issues](https://github.com/SpreadSheets600/Aster/issues) first, since Aster is in beta and some problems may already be reported.
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Windows
+    validations:
+      required: true
+
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      description: "macOS: Apple menu → About This Mac. Windows: Settings → System → About."
+      placeholder: "e.g. macOS 15.1 or Windows 11 23H2"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Aster version
+      description: Shown in the About window or on the release you downloaded.
+      placeholder: "e.g. 0.1.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Aster
+        2. Go to ...
+        3. Click ...
+        4. See the problem
+    validations:
+      required: true
+
+  - type: textarea
+    id: extension
+    attributes:
+      label: Extension or website
+      description: If this involves a browser extension or a specific site, name it and add a link.
+    validations:
+      required: false
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots, recordings or logs
+      description: Drag and drop files here. Remove any personal information first.
+    validations:
+      required: false
