@@ -2,7 +2,6 @@
   <img src="./assets/logo.png" alt="Aster logo" width="128">
   <h1>Aster</h1>
   <p>The browser crafted for you.</p>
-  <br>
   <a href="https://github.com/aryan-madan/aster/stargazers"><img src="https://img.shields.io/github/stars/aryan-madan/aster?style=flat&logo=github&logoColor=white&label=Stars&labelColor=18181B&color=3F3F46" alt="GitHub Stars"></a>&nbsp;<a href="https://github.com/aryan-madan/aster"><img src="https://img.shields.io/github/downloads/aryan-madan/aster/total?style=flat&logo=github&logoColor=white&label=Downloads&labelColor=18181B&color=3F3F46" alt="GitHub Downloads"></a>
 </div>
 
