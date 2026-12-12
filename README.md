@@ -1,11 +1,11 @@
 <div align="center">
   <img src="./assets/logo.png" alt="Aster logo" width="96">
   <h1>Aster</h1>
-  <em>A browser crafted for you.</em>
-  <br><br>
+  <p>A browser crafted for you.</p>
   <a href="https://github.com/aryan-madan/aster/stargazers"><img src="https://img.shields.io/github/stars/aryan-madan/aster?style=flat&logo=github&logoColor=white&label=Stars&labelColor=18181B&color=3F3F46" alt="GitHub Stars"></a>&nbsp;
-  <a href="https://github.com/aryan-madan/aster"><img src="https://img.shields.io/github/downloads/aryan-madan/aster/total?style=flat&logo=github&logoColor=white&label=Downloads&labelColor=18181B&color=3F3F46" alt="GitHub Downloads"></a>
-  <h3><a href="./assets/MAC.md">Download for macOS</a> &nbsp;·&nbsp; <a href="./assets/WINDOWS.md">Download for Windows</a></h3>
+  <a href="https://github.com/aryan-madan/aster"><img src="https://img.shields.io/github/downloads/aryan-madan/aster/total?style=flat&logo=github&logoColor=white&label=Downloads&labelColor=18181B&color=3F3F46" alt="GitHub Downloads"></a>&nbsp;
+  <a href="./assets/MAC.md"><img src="https://img.shields.io/badge/Download-macOS-3F3F46?style=flat&labelColor=18181B" alt="Download for macOS"></a>&nbsp;
+  <a href="./assets/WINDOWS.md"><img src="https://img.shields.io/badge/Download-Windows-3F3F46?style=flat&labelColor=18181B" alt="Download for Windows"></a>
   <hr>
 </div>
 
