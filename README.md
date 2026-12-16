@@ -5,6 +5,11 @@
   <a href="https://github.com/aryan-madan/aster/stargazers"><img src="https://img.shields.io/github/stars/aryan-madan/aster?style=flat&logo=github&logoColor=white&label=Stars&labelColor=18181B&color=3F3F46" alt="GitHub Stars"></a>&nbsp;<a href="https://github.com/aryan-madan/aster"><img src="https://img.shields.io/github/downloads/aryan-madan/aster/total?style=flat&logo=github&logoColor=white&label=Downloads&labelColor=18181B&color=3F3F46" alt="GitHub Downloads"></a>
 </div>
 
+<div align="center">
+  <br>
+  <img src="./assets/preview.webp" alt="Aster's new tab with tab search open over a mountain lake" width="100%">
+</div>
+
 ## Downloads
 
 > [!NOTE]
