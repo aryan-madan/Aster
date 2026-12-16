@@ -2,7 +2,7 @@
   <img src="./assets/logo.png" alt="Aster logo" width="128">
   <h1>Aster</h1>
   <p>The browser crafted for you.</p>
-  <a href="https://github.com/aryan-madan/aster/stargazers"><img src="https://img.shields.io/github/stars/aryan-madan/aster?style=flat&logo=github&logoColor=white&label=Stars&labelColor=18181B&color=3F3F46" alt="GitHub Stars"></a>&nbsp;<a href="https://github.com/aryan-madan/aster"><img src="https://img.shields.io/github/downloads/aryan-madan/aster/total?style=flat&logo=github&logoColor=white&label=Downloads&labelColor=18181B&color=3F3F46" alt="GitHub Downloads"></a>
+  <a href="https://github.com/aryan-madan/aster/stargazers"><img src="https://img.shields.io/github/stars/aryan-madan/aster?style=flat&label=Stars&labelColor=18181B&color=3F3F46&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTEyIDEuNmwzLjEgNi45IDcuNS43LTUuNyA1IDEuNyA3LjRMMTIgMTcuOWwtNi42IDMuNyAxLjctNy40LTUuNy01IDcuNS0uN3oiLz48L3N2Zz4%3D" alt="GitHub Stars"></a>&nbsp;<a href="https://github.com/aryan-madan/aster"><img src="https://img.shields.io/github/downloads/aryan-madan/aster/total?style=flat&logo=github&logoColor=white&label=Downloads&labelColor=18181B&color=3F3F46" alt="GitHub Downloads"></a>&nbsp;<img src="https://img.shields.io/badge/Status-Beta-3F3F46?style=flat&labelColor=18181B&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTkuNCAyaDUuMnYxLjloLTF2NC41bDQuMiA4LjNjLjggMS41LS4zIDMuMy0yIDMuM0g4LjJjLTEuNyAwLTIuOC0xLjgtMi0zLjNsNC4yLTguM1YzLjloLTF6Ii8%2BPC9zdmc%2B" alt="Status: Beta">
 </div>
 
 <div align="center">
